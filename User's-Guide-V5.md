@@ -1,5 +1,7 @@
 ## General Description
 
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/931f403c-4b21-4cf7-bc9a-1083e3b6dc6b)
+
 The 8-RELAYS card is a stackable expansion card for Raspberry Pi. The card is compatible with all
 Raspberry Pi versions from Zero to 4. It offers a compact and inexpensive solution for adding up to 64
 relays to your Raspberry Pi project.
@@ -40,15 +42,23 @@ remaining 24 GPIOs available for the user.
 ## What's in Your Kit
 
 1. 8-RELAYS Card for Raspberry Pi
+
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/e790fdd4-44f9-4317-9e30-7df61bf9f185)
+
 2. Mounting hardware
     - Four M2.5x19mm male-female brass standoffs
     - Four M2.5x5mm brass screws
     - Four M2.5 brass nuts
 
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/d10a0c48-8bb9-48f6-8922-803c74f7cc64)
+
 3. Two jumpers.
 
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/df08034f-1086-4c1d-907a-3f2d388affb0)
 
 4. All the required female mating connectors.
+
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/ce031588-5f5a-4e3e-b3a5-a932a85344e9)
 
 ## Quick Start-up Guide
 
@@ -69,6 +79,8 @@ sudo make install
 
 
 ## Board Layout
+
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/b159f209-49e6-4d72-84c6-60d9fe4b279f)
 
 Your 8-RELAYS card comes with appropriate mounting hardware. Up to eight 8-RELAYS cards can be
 stacked on top of one Raspberry Pi. Eight LEDs indicate the status of their respective relay. An LED is lit
@@ -98,16 +110,11 @@ switches. A maximum stack of eight cards requires a total of 12 jumpers.
 Cards can be installed on Raspberry Pi in any order. The 3 position jumper or DIP switch is selecting the
 stack level of the card, as follows:
 
-JMP/SW OFF OFF OFF ON OFF OFF OFF ON OFF ON ON OFF
-STACK LEVEL 0 1 2 3
-I2C ADDR. 0x27 0x26 0x25 0x
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/c379e690-5248-4f5e-828f-d36999251e7e)
 
-JMP/SW (^) OFF OFF ON ON OFF ON OFF ON ON ON ON ON
-STACK LEVEL 4 5 6 7
-I2C ADDR. 0x23 0x22 Ox21 Ox
-To find out the stack level of all the cards installed in your system run the command line with the “-list”
-option.
-Note1: Previous version of the 8-Relay card has I2C address range 0x38-0x3F
+To find out the stack level of all the cards installed in your system run the command line with the “-list” option.
+
+> Note: Previous version of the 8-Relay card had I2C address range 0x38-0x3F
 
 ## OpenPLC Setup
 
@@ -144,6 +151,8 @@ supply rated 4A or higher, with a split cable to power multiple cards.
 
 
 ## Mechanical Specifications
+
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/0b5e4088-9751-4a58-be53-a2ea954355f5)
 
 The card is compatible with any card manufactured by Sequent Microsystems and can be mounted in
 any order. You may also intermix cards from other vendors, assuming they do not use the same I2C
