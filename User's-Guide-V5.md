@@ -52,11 +52,11 @@ remaining 24 GPIOs available for the user.
 
 ![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/d10a0c48-8bb9-48f6-8922-803c74f7cc64)
 
-3. Two jumpers.
+3. Two jumpers
 
-![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/df08034f-1086-4c1d-907a-3f2d388affb0)
+![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/df51d7e3-2a2a-44b5-8fe7-ffee280f1c64)
 
-4. All the required female mating connectors.
+4. All the required female mating connectors
 
 ![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/ce031588-5f5a-4e3e-b3a5-a932a85344e9)
 
