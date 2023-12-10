@@ -112,7 +112,7 @@ stack level of the card, as follows:
 
 ![image](https://github.com/SequentMicrosystems/8relind-rpi/assets/63238534/c379e690-5248-4f5e-828f-d36999251e7e)
 
-To find out the stack level of all the cards installed in your system run the command line with the “-list” option.
+To find out the stack level of all the cards installed in your system run the command line with the `-list` option.
 
 > Note: Previous version of the 8-Relay card had I2C address range 0x38-0x3F
 
